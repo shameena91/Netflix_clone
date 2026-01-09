@@ -1,0 +1,77 @@
+.title-cards {
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.title-cards h2 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #fff;
+}
+
+/* Horizontal scroll like related list */
+.card-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  height: 220px;
+  white-space: nowrap;
+}
+
+.card-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Card box same as related movies */
+.card {
+  position: relative;
+  min-width: 240px;
+  height: 220px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* Image same size as related movies */
+.card img {
+  width: 240px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: 0.3s ease-in-out;
+}
+
+/* Hover zoom like related movies */
+.card:hover img {
+  transform: scale(1.07);
+}
+
+/* Title bottom-right like related movies */
+.card p {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  color: white;
+  font-size: 14px;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+}
+
+/* Responsive same as related */
+@media (max-width: 800px) {
+  .title-cards h2 {
+    font-size: 16px;
+  }
+
+  .card {
+    min-width: 165px;
+  }
+
+  .card img {
+    width: 165px;
+    height: 200px;
+  }
+
+  .card p {
+    font-size: 10px;
+  }
+}

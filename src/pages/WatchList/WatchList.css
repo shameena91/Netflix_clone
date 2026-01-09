@@ -1,0 +1,115 @@
+.watch-main {
+  padding-left: 6%;
+  padding-top: 150px;
+}
+/* Correct grid styling */
+.watch-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    color: #fff;
+}
+
+.watch-heading{
+   margin-top: 3%;
+   color:red;
+}
+
+.watch-card {
+    position: relative;
+    cursor: pointer;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.watch-card:hover {
+    transform: scale(1.08);
+    z-index: 10;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.7);
+}
+
+.watch-card img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+.watch-card p {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    margin: 0;
+    width: calc(100% - 20px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.watch-card button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(229, 9, 20, 0.85);
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.watch-card:hover button {
+    opacity: 1;
+}
+
+/* Empty box */
+.empty-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+.Epty {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.empty-btn {
+    padding: 15px 20px;
+    background: rgba(229, 9, 20, 0.85);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .watch-card img {
+    height: 220px;
+  }
+}
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .watch-main {
+    padding-top: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .watch-main {
+    padding-top: 220px;
+  }
+}
